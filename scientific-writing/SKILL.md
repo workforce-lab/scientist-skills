@@ -5,11 +5,19 @@ description: "Use when writing, reviewing, editing or discussing a research pape
 
 # Scientific writing
 
-v0.7, 13 December 2026
+v0.8, 16 December 2026
 
 This skill gives the basics of how a scientific paper is written. Authors know these basics, and an agent has to be told them explicitly. Where a published guide states a rule, the skill names the guide. It cites the guides and does not repeat them.
 
 The skill cife-horseshoe, in the same repository, gives the research method and what a paper holds. The skill writing-style-guides, in the same repository, names the guides for the prose. This skill does not repeat them.
+
+## Optional dependencies
+
+Two skills in the public repository K-Dense-AI/scientific-agent-skills (https://github.com/K-Dense-AI/scientific-agent-skills, MIT license) go further on two tasks. They are optional: load one only when the task is the one named here, because loading them for every paper adds length the work does not need.
+
+- K-Dense's scientific-writing skill (skills/scientific-writing): load it when preparing a manuscript for submission, to check evidence provenance, reporting-guideline coverage and declarations. It shares this skill's name; it is the K-Dense one.
+- K-Dense's citation-management skill (skills/citation-management): load it when finding papers, verifying citation details or generating BibTeX entries.
+- The public repository Imbad0202/academic-research-skills (https://github.com/Imbad0202/academic-research-skills, CC BY-NC 4.0 license) holds a multi-agent pipeline for a paper from research to final draft. Load its academic-paper skill only when the user asks for a full paper pipeline, and its academic-paper-reviewer skill only when the user asks for a simulated peer review of a draft.
 
 ## The order of writing
 
