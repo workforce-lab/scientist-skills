@@ -5,7 +5,7 @@ description: "How to develop a technical report, on a piece of construction work
 
 # Technical report
 
-v0.5, 31 December 2026
+v0.6, 1 January 2027
 
 A technical report presents a piece of work so that a reader can check it and repeat it: the scope, the method, the calculations and the results. The rules here are the author's, given on 8, 23 and 31 December 2026. The structure is that of the standard, with one change: it has no section called Conclusions.
 
@@ -34,7 +34,7 @@ The report has three groups of parts:
 - **Body**, in this order:
   - **Summary.** The problem, the method and the main results, short enough to read alone.
   - **Introduction.** The subject, the purpose and the scope of the work. A report on a research question adds a literature review.
-  - **Methods, assumptions and procedures.** What the work was calculated from and how, so that a reader can repeat it.
+  - **Methods, assumptions and procedures.** The methods are the methodology: they say which research method the work uses, such as a case study or a survey, and why that method can answer the research questions. The assumptions and the procedures say what the work was calculated from and how, so that a reader can repeat it.
   - **Results and discussion.** What the calculations or the observations gave, and then what they mean, marked as not validated.
   - **Limitations, open questions and suggestions for future investigation.** What the work did not cover, what is still unknown, and what to measure next. They take the place of the standard's conclusions, because the conclusions of the work stand in the discussion or, better, show in the graphics of its data.
   - **Recommendations,** only when the work leads to an action.
